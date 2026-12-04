@@ -10,5 +10,8 @@
     "support": {
         "issues": "https://www.drupal.org/project/issues/improved_multi_select",
         "source": "https://git.drupalcode.org/project/improved_multi_select"
+    },
+    "replace": {
+        "drupal/improved_multi_select": "self.version"
     }
 }
