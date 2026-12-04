@@ -5,6 +5,10 @@
     "license": "GPL-2.0-or-later",
     "homepage": "https://www.drupal.org/project/improved_multi_select",
     "require": {
-        "drupal/core": "^9.2 || ^10"
+        "drupal/core": "^10.3 || ^11"
+    },
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/improved_multi_select",
+        "source": "https://git.drupalcode.org/project/improved_multi_select"
     }
 }
