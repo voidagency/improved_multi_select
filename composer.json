@@ -1,0 +1,10 @@
+{
+    "name": "voidagency/improved_multi_select",
+    "description": "The Improved Multi Select module improve UX by replacing default multi-select boxes with two panel list and search box.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/improved_multi_select",
+    "require": {
+        "drupal/core": "^9.2 || ^10"
+    }
+}
